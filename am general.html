@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AM</title>
+    <style>
+    body {
+      /* Cambia la URL de la imagen y el color de fondo aquí */
+      background: url(racin\ logo\ chico.png) no-repeat center center fixed;
+      background-size: cover;
+      background-color: #fffefc; /* Cambia este color para modificar el color de fondo */
+      color: #ffffff;
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+    body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(201, 178, 153, 0.5); /* Ajusta el último valor para más o menos transparencia */
+  z-index: 0;
+  pointer-events: none;
+}
+body, .container {
+  position: relative;
+  z-index: 1;
+}
+ .container {
+      max-width: 900px;
+      margin: 0 auto;
+      text-align: center;
+      padding: 40px 20px;
+      background: none;
+      border-radius: 16px;
+      margin-top: 40px;
+      color: black;
+ }
+ .descripcion {
+      margin-bottom: 0%;
+      font-size: 1.2em;
+      color: black;
+      text-align: left; /* Esto alinea el texto a la izquierda */
+    }
+    hr {
+  border: none;
+  border-top: 2px solid #14141442; /* Línea negra, puedes cambiar el grosor */
+  margin: 24px 0;
+}
+.descripcion h3 {
+  margin-bottom: 0px; /* Reduce el espacio debajo del h2 */
+}
+
+.descripcion p {
+  margin-top: 0;      /* Elimina el espacio arriba del párrafo */
+margin-bottom: 0; /* Espacio debajo del párrafo */
+}
+.descripcion-flex .contenido-flex {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.img-descripcion {
+  width: 180px;
+  height: auto;
+  border-radius: 10px;
+  object-fit: cover;
+}
+   
+</style>
+</head>
+<body>
+  <div class="container">
+    <h1>Esquema basico de una comunicacion electronica</h1>
+    <hr>
+   
+<center><h1>Modulación en amplitud </h1></center>
+<br>
+<h1>La modulación en amplitud (AM) es uno de los métodos más antiguos y ampliamente utilizados para la transmisión de señales mediante ondas de radio. Su principio básico consiste en variar la amplitud de una onda portadora de alta frecuencia en proporción a la amplitud instantánea de una señal moduladora, que representa la información que se desea transmitir, como por ejemplo la voz humana, música o cualquier otra señal analógica.</h1>
+<img src="amplitud-modulada-am.png" width="480" height="320">
+<br>
+<center><h1>Ecuación de AM en función del tiempo </h1></center>
+<br>
+<h1>Si nosotros tenemos 2 señales (Portadora y modulante), debemos sumarlas y utilizando la fórmula de identidad trigonométrica podemos ver claramente que existen 3 términos bien definidos (la portadora y las 2 bandas laterales).</h1>
+<img src="ecuacion de am en funcion del tiempo.png" width="480" height="320">
+<br>
+<center><h1>Bandas laterales</h1></center>
+<br>
+<h1>Las bandas laterales, son las nuevas frecuencias que se generan por debajo y por encima de la portadora, estas son las que transmiten información y se las conocen como banda lateral superior(BLS) y banda lateral inferior(BLI)</h1>
+<img src="BANDAS LATERALES.png" width="480" height="320">
+<br>
+<center><h1>AM en función de la frecuencia</h1></center>
+<br>
+<h1>En el grafico de abajo podemos distinguir claramente que tenemos una frecuencia para la portador y tenemos frecuencias diferentes para las bandas laterales de esta transmisión.</h1>
+<img src="am en funcion de la frecuencia.png" width="480" height="320">
+<br>
+<h1>El índice de nodulación describe la profundidad o el grado de amplitud en el que la onda de amplitud es variedad por la modulante, y se representa con la letra m. si queremos saber el porcentaje de modulación solo debemos multiplicar este valor por 100. Según su índice de modulación estas pueden ser : 
+Modulación al 100%: Cuando el índice es igual a 1
+Sub modulación: Cuando el índice es menor que 1
+Sobre modulación: Cuando el índice es mayor que 1 </h1>
+<img src="indice y porcentaje de modulacion.png" width="480" height="320">
+<br>
+<center><h1>Longitud de Onda</h1></center>
+<br>
+<h1>La longitud de onda se define como la distancia entre 2 puntos de una señal y esta esta inversamente  relacionada con la frecuencia en la siguiente formula.</h1>
+<img src="longitud de onda.png" width="480" height="320">
+<center><h1>Potencia de la portadora </h1></center>
+<br>
+<h1>Para calcular la potencia de la portadora debemos utilizar el valor eficaz de la señal y la carga</h1>
+<img src="potencia de portadora.png" width="480" height="320">
+<br>
+<center><h1>Potencia de bandas laterales</h1></center>
+<br>
+<h1>Para la potencia de las bandas laterales debemos utilizar la potencia de la portadora y además el índice de modulación, el cual explicaremos como se obtiene mas a delante. </h1>
+<img src="potencia de bandas laterales.png" width="480" height="320">
+<br>
+<center><h1>Potencia en AM</h1></center>
+<br>
+<h1>Si nosotros deseamos calcular la potencia total de AM debemos sumar la potencia de la portadora con la potencia de la BLS y la BLS. </h1>
+<img src="potencia en am.png" width="480" height="320">
+<br>
+<center><h1>Transmisión de AM</h1></center>
+<br>
+<h1>Dentro de la transmisión am tenemos 2 grandes grupos como son la transmisión de am de bajo nivel y de alto nivel, la primera utilizada con poca potencia para sistemas de comunicación de corto alcance y la segunda utilizada con mayor potencia, pensada para comunicaciones a largo alcance. En las de bajo nivel primero se modula y luego se amplifica y en las de alto nivel primeo se amplifica y luego se modula. </h1>
+<center><h1>Transmisión de AM bajo nivel</h1></center>
+<br>
+<img src="transmision en am bajo nivel.png" width="480" height="320">
+<br>
+<center><h1>Transmisión de AM alto nivel</h1></center>
+<br>
+<img src="transmision en am alto nivel.png" width="480" height="320">
+<br>
+<center><h1>Receptor Am</h1></center>
+<br>
+<h1>El ejemplo mas sencillo par un recepción de am es de la radio galena, donde al cambiar la capacitancia vamos a esta sintonizando una frecuencia diferente para luego recuperar la modulante. </h1>
+<img src="receptor en am radio galera.png" width="480" height="320">

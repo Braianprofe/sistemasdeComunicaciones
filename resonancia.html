@@ -1,0 +1,89 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resonancia</title>
+    <style>
+    body {
+      /* Cambia la URL de la imagen y el color de fondo aquí */
+      background: url(racin\ logo\ chico.png) no-repeat center center fixed;
+      background-size: cover;
+      background-color: #fffefc; /* Cambia este color para modificar el color de fondo */
+      color: #ffffff;
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+    body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(201, 178, 153, 0.5); /* Ajusta el último valor para más o menos transparencia */
+  z-index: 0;
+  pointer-events: none;
+}
+body, .container {
+  position: relative;
+  z-index: 1;
+}
+ .container {
+      max-width: 900px;
+      margin: 0 auto;
+      text-align: center;
+      padding: 40px 20px;
+      background: none;
+      border-radius: 16px;
+      margin-top: 40px;
+      color: black;
+ }
+ .descripcion {
+      margin-bottom: 0%;
+      font-size: 1.2em;
+      color: black;
+      text-align: left; /* Esto alinea el texto a la izquierda */
+    }
+    hr {
+  border: none;
+  border-top: 2px solid #14141442; /* Línea negra, puedes cambiar el grosor */
+  margin: 24px 0;
+}
+.descripcion h3 {
+  margin-bottom: 0px; /* Reduce el espacio debajo del h2 */
+}
+
+.descripcion p {
+  margin-top: 0;      /* Elimina el espacio arriba del párrafo */
+margin-bottom: 0; /* Espacio debajo del párrafo */
+}
+.descripcion-flex .contenido-flex {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.img-descripcion {
+  width: 180px;
+  height: auto;
+  border-radius: 10px;
+  object-fit: cover;
+}
+   
+</style>
+</head>
+<body>
+  <div class="container">
+    <h1>Resonancia</h1>
+    <hr>
+<center><h1>Resonancia en serie y paralelo </h1></center>
+<br>
+<h1>En un circuito RLC la frecuencia de resonancia es aquella frecuencia en la que la reactancia capacitiva va a igualar a la inductiva, ya que las mismas se van a estar restando.  Para ambas la formula va a ser la misma. </h1>
+<img src="formula resonancia serie y paralelo.png" width="480" height="320">
+<br>
+<center><h1>Resonancia en serie y paralelo </h1></center>
+<br>
+<h1>Tenemos 2 tipos de resonancia, en serie y en paralelo . Siendo la resonancia en serie un filtro pasa banda y la de paralelo un filtro rechaza banda. </h1>
+<img src="resonancia serie y paralelo.png" width="480" height="320">
+<br>

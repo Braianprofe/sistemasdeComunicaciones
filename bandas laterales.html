@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bandas Laterales</title>
+    <style>
+    body {
+      /* Cambia la URL de la imagen y el color de fondo aquí */
+      background: url(racin\ logo\ chico.png) no-repeat center center fixed;
+      background-size: cover;
+      background-color: #fffefc; /* Cambia este color para modificar el color de fondo */
+      color: #ffffff;
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+    body::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(201, 178, 153, 0.5); /* Ajusta el último valor para más o menos transparencia */
+  z-index: 0;
+  pointer-events: none;
+}
+body, .container {
+  position: relative;
+  z-index: 1;
+}
+ .container {
+      max-width: 900px;
+      margin: 0 auto;
+      text-align: center;
+      padding: 40px 20px;
+      background: none;
+      border-radius: 16px;
+      margin-top: 40px;
+      color: black;
+ }
+ .descripcion {
+      margin-bottom: 0%;
+      font-size: 1.2em;
+      color: black;
+      text-align: left; /* Esto alinea el texto a la izquierda */
+    }
+    hr {
+  border: none;
+  border-top: 2px solid #14141442; /* Línea negra, puedes cambiar el grosor */
+  margin: 24px 0;
+}
+.descripcion h3 {
+  margin-bottom: 0px; /* Reduce el espacio debajo del h2 */
+}
+
+.descripcion p {
+  margin-top: 0;      /* Elimina el espacio arriba del párrafo */
+margin-bottom: 0; /* Espacio debajo del párrafo */
+}
+.descripcion-flex .contenido-flex {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.img-descripcion {
+  width: 180px;
+  height: auto;
+  border-radius: 10px;
+  object-fit: cover;
+}
+   
+</style>
+</head>
+<body>
+  <div class="container">
+    <h1>Bandas Laterales</h1>
+    <hr>
+<center><h1>Transmisión de AM con banda lateral única</h1></center>
+<br>
+<h1>Si nosotros tenemos una transmisión convencional de AM vamos a tener 2 problemas, la primera es que la portadora consume 2/3 de la potencia total y  la segunda es que vamos a utilizar demasiado ancho de banda por poseer la información duplicada en las bandas laterales.</h1>
+<img src="banda lateral unica.png" width="480" height="320">
+<br>
+<center><h1>banda lateral unica con portadora a maxima potencia</h1></center>
+<br>
+<img src="banda lateral maxima potencia.png" width="480" height="320">
+<br>
+<center><h1>banda lateral unica con portadora suprimida</h1></center>
+<br>
+<img src="banda lateral suprimida.png" width="480" height="320">
+<br>
+<center><h1>banda lateral unica con portadora reducida</h1></center>
+<br>
+<img src="banda lateral reducida.png" width="480" height="320">
+<br>
+<center><h1>Doble banda literal independiente</h1></center>
+<br>
+<img src="doble banda lateral.png" width="480" height="320">
+<br>
+
+<center><h1>Modulación digital </h1></center>
+<br>
+<h1>LA modulación digital ASK es un tipo de modulación dende la amplitud de la portadora de una señal se traduce en bits binarios, es decir un valor alto significa 1 y un valor bajo significa 0. Esto se logra gracias a un modulador basado en transistores. </h1>
+<img src="modulacion digital.png" width="480" height="320">
+<br>
